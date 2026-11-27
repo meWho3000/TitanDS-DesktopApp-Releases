@@ -42,13 +42,26 @@ https://github.com/meWho3000/TitanDS-DesktopApp-Releases/releases
 *   other contact methods listed on my website
 <br><br>
 
-## License
-CC BY-NC - licensed under the Creative Commons Attribution-NonCommercial 4.0 International License.
+## License & Disclaimer
+
+* *This screensaver is released as **freeware** for personal, non-commercial use only. You may download, install, and share the unmodified executable for free, but you may not sell, decompile, reverse-engineer, or redistribute modified versions of this software.*
+* *All STAR TREK trademarks & logos are owned by CBS Studios Inc. Not endorsed, sponsored or affiliated with CBS Studios Inc. or the Star Trek franchise.*
+
 <br><br>
 
 
 
 
--- meWho Rob 🖖<br>
-Built with ❤️  &nbsp; www.mewho.com<br>
-If you enjoy the projects I make, please consider supporting me via [Patreon](https://www.patreon.com/mewho) or [Ko-Fi](https://ko-fi.com/system47) (☕Raktajino). Thanks!
+## <p align="center">❤️ Support My Projects</p>
+
+If you enjoy the free projects I make and would like to support my work, please consider the following. <b><i>Thanks!</i></b>
+
+
+- Become a paid member of [my Patreon community](https://www.patreon.com/mewho)
+- Buy me a coffee or Raktajino via [PayPal.me/meWhoRob](https://paypal.me/meWhoRob) or the [Ko-Fi platform](https://ko-fi.com/system47)
+- Watch/like/share/subscribe to [my YouTube channel](https://youtube.com/@system47) videos
+
+<p align="center">  
+Cheers ~ Built with 🧡<br />
+meWho•Rob 🖖 www.mewho.com
+</p>
